@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة الأسبوع الأول - الدراسات الإسلامية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Amiri', serif;
+            position: relative;
+        }
+        
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 4rem;
+            color: rgba(16, 185, 129, 0.3);
+            font-weight: bold;
+            z-index: -1;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        
+        .day-card {
+            transition: all 0.3s ease;
+            border-right: 4px solid #059669;
+        }
+        
+        .day-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .activity-card {
+            transition: all 0.2s ease;
+            border-left: 3px solid transparent;
+        }
+        
+        .activity-card:hover {
+            border-left-color: #10b981;
+            background-color: #f0fdf4;
+        }
+        
+        .print-btn {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .islamic-icon {
+            font-size: 2rem;
+            color: #059669;
+        }
+        
+        @media print {
+            .no-print { display: none !important; }
+            .watermark { color: rgba(16, 185, 129, 0.05) !important; }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-emerald-50 to-green-100 min-h-screen">
+    <!-- العلامة المائية -->
+    <div class="watermark">عبدالرحمن الحجيلي</div>
+    
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- الهيدر -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-8 border-t-4 border-emerald-600">
+            <div class="text-center mb-6">
+                <h1 class="text-4xl font-bold gradient-text mb-2">🕌 خطة الأسبوع الأول</h1>
+                <h2 class="text-2xl text-emerald-600 mb-4">"أسبوع القيم الإسلامية الأساسية"</h2>
+                <div class="bg-emerald-50 rounded-lg p-4 inline-block">
+                    <p class="text-lg text-gray-700"><strong>🏫 مدرسة الزبير بن العوام</strong></p>
+                    <p class="text-lg text-gray-700"><strong>📅 العام الدراسي 1447 هـ</strong></p>
+                    <p class="text-lg text-emerald-600 font-bold"><strong>👨‍🏫 المعلم: عبدالرحمن الحجيلي</strong></p>
+                </div>
+            </div>
+            
+            <!-- المادة المستهدفة -->
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-gradient-to-r from-emerald-50 to-emerald-100 rounded-lg p-6 border-r-4 border-emerald-500">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-3 text-center">🕌 الدراسات الإسلامية</h3>
+                    <p class="text-gray-700 text-center">تعلم القيم الإسلامية الأساسية والآداب الإسلامية البسيطة المناسبة لطلاب الصف الأول</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- أيام الأسبوع -->
+        <div class="space-y-8">
+            <!-- اليوم الأول -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold ml-4">1</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-bold text-gray-800">اليوم الأول (الأحد)</h3>
+                        <div class="flex items-center gap-4 mt-2">
+                            <div class="islamic-icon bg-emerald-50 rounded-lg px-4 py-2">🤲</div>
+                            <p class="text-emerald-600 font-semibold text-lg">التعريف بالله سبحانه وتعالى</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-card bg-emerald-50 rounded-lg p-6">
+                    <h4 class="font-bold text-emerald-800 mb-4 text-xl">🕌 أنشطة اليوم</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-emerald-700 mb-3">🌟 التعريف البسيط</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>الله ربي وخالقي</li>
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>الله خلق كل شيء جميل حولنا</li>
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>الله يحبنا ونحن نحب الله</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-emerald-700 mb-3">🙏 التطبيق العملي</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>تعلم قول "الحمد لله" عند رؤية شيء جميل</li>
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>النظر إلى السماء والأشجار والورود</li>
+                                <li class="flex items-start"><span class="text-emerald-500 ml-2">•</span>شكر الله على النعم البسيطة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold text-emerald-700 mb-3">🎵 النشاط التفاعلي</h5>
+                        <p class="text-gray-700">أنشودة بسيطة عن حب الله وجمال خلقه</p>
+                    </div>
+                </div>
+                
+                <div class="mt-4 bg-yellow-50 rounded-lg p-4 border-r-4 border-yellow-400">
+                    <h5 class="font-bold text-yellow-800 mb-2">🏠 النشاط المنزلي</h5>
+                    <p class="text-gray-700">النظر مع الأهل إلى الأشياء الجميلة في البيت وقول "الحمد لله"</p>
+                </div>
+            </div>
+
+            <!-- اليوم الثاني -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gradient-to-r from-teal-500 to-teal-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold ml-4">2</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-bold text-gray-800">اليوم الثاني (الاثنين)</h3>
+                        <div class="flex items-center gap-4 mt-2">
+                            <div class="islamic-icon bg-teal-50 rounded-lg px-4 py-2">👋</div>
+                            <p class="text-teal-600 font-semibold text-lg">آداب السلام في الإسلام</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-card bg-teal-50 rounded-lg p-6">
+                    <h4 class="font-bold text-teal-800 mb-4 text-xl">🕌 أنشطة اليوم</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-teal-700 mb-3">👋 تعلم السلام</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>تعلم قول "السلام عليكم"</li>
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>تعلم الرد "وعليكم السلام"</li>
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>السلام يجعلنا أصدقاء طيبين</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-teal-700 mb-3">🤝 التطبيق العملي</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>نسلم على المعلم عند الدخول</li>
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>نسلم على الأصدقاء في الفصل</li>
+                                <li class="flex items-start"><span class="text-teal-500 ml-2">•</span>نسلم على الأهل في البيت</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold text-teal-700 mb-3">🎭 النشاط التمثيلي</h5>
+                        <p class="text-gray-700">تمثيل مواقف السلام المختلفة (دخول البيت، لقاء الأصدقاء)</p>
+                    </div>
+                </div>
+                
+                <div class="mt-4 bg-yellow-50 rounded-lg p-4 border-r-4 border-yellow-400">
+                    <h5 class="font-bold text-yellow-800 mb-2">🏠 النشاط المنزلي</h5>
+                    <p class="text-gray-700">تطبيق السلام مع جميع أفراد الأسرة والجيران</p>
+                </div>
+            </div>
+
+            <!-- اليوم الثالث -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gradient-to-r from-pink-500 to-pink-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold ml-4">3</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-bold text-gray-800">اليوم الثالث (الثلاثاء)</h3>
+                        <div class="flex items-center gap-4 mt-2">
+                            <div class="islamic-icon bg-pink-50 rounded-lg px-4 py-2">🍎</div>
+                            <p class="text-pink-600 font-semibold text-lg">آداب الطعام في الإسلام</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-card bg-pink-50 rounded-lg p-6">
+                    <h4 class="font-bold text-pink-800 mb-4 text-xl">🕌 أنشطة اليوم</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-pink-700 mb-3">🤲 آداب ما قبل الطعام</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>غسل اليدين قبل الأكل</li>
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>قول "بسم الله" قبل الأكل</li>
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>الأكل باليد اليمنى</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-pink-700 mb-3">🙏 آداب ما بعد الطعام</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>قول "الحمد لله" بعد الأكل</li>
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>شكر من أعد الطعام</li>
+                                <li class="flex items-start"><span class="text-pink-500 ml-2">•</span>عدم الإسراف في الطعام</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold text-pink-700 mb-3">🤝 آداب المشاركة</h5>
+                        <p class="text-gray-700">تعلم مشاركة الطعام مع الأصدقاء والعطف على الفقراء</p>
+                    </div>
+                </div>
+                
+                <div class="mt-4 bg-yellow-50 rounded-lg p-4 border-r-4 border-yellow-400">
+                    <h5 class="font-bold text-yellow-800 mb-2">🏠 النشاط المنزلي</h5>
+                    <p class="text-gray-700">تطبيق آداب الطعام مع الأسرة في جميع الوجبات</p>
+                </div>
+            </div>
+
+            <!-- اليوم الرابع -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gradient-to-r from-amber-500 to-amber-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold ml-4">4</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-bold text-gray-800">اليوم الرابع (الأربعاء)</h3>
+                        <div class="flex items-center gap-4 mt-2">
+                            <div class="islamic-icon bg-amber-50 rounded-lg px-4 py-2">❤️</div>
+                            <p class="text-amber-600 font-semibold text-lg">حب وطاعة الوالدين</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-card bg-amber-50 rounded-lg p-6">
+                    <h4 class="font-bold text-amber-800 mb-4 text-xl">🕌 أنشطة اليوم</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-amber-700 mb-3">❤️ حب الوالدين</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>الوالدان هما أغلى الناس</li>
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>نحب بابا وماما كثيراً</li>
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>الله يحب الأطفال الذين يحبون والديهم</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-amber-700 mb-3">🤗 طاعة الوالدين</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>نطيع بابا وماما</li>
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>نساعدهما في البيت</li>
+                                <li class="flex items-start"><span class="text-amber-500 ml-2">•</span>نقول لهما كلمات جميلة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold text-amber-700 mb-3">💝 أعمال الخير</h5>
+                        <p class="text-gray-700">تعلم طرق بسيطة لإسعاد الوالدين (الابتسامة، المساعدة، الطاعة)</p>
+                    </div>
+                </div>
+                
+                <div class="mt-4 bg-yellow-50 rounded-lg p-4 border-r-4 border-yellow-400">
+                    <h5 class="font-bold text-yellow-800 mb-2">🏠 النشاط المنزلي</h5>
+                    <p class="text-gray-700">عمل شيء جميل للوالدين (رسمة، مساعدة بسيطة، كلمة حلوة)</p>
+                </div>
+            </div>
+
+            <!-- اليوم الخامس -->
+            <div class="day-card bg-white rounded-xl shadow-lg p-6">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gradient-to-r from-rose-500 to-rose-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold ml-4">5</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl font-bold text-gray-800">اليوم الخامس (الخميس)</h3>
+                        <div class="flex items-center gap-4 mt-2">
+                            <div class="islamic-icon bg-rose-50 rounded-lg px-4 py-2">🙏</div>
+                            <p class="text-rose-600 font-semibold text-lg">الشكر والحمد لله</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="activity-card bg-rose-50 rounded-lg p-6">
+                    <h4 class="font-bold text-rose-800 mb-4 text-xl">🕌 أنشطة اليوم</h4>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h5 class="font-bold text-rose-700 mb-3">🙏 شكر الله</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نشكر الله على نعمه الكثيرة</li>
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نقول "الحمد لله" كثيراً</li>
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نشكر الله على الصحة والطعام</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-rose-700 mb-3">💖 شكر الناس</h5>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نشكر الأهل على اهتمامهم</li>
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نشكر المعلم على تعليمه</li>
+                                <li class="flex items-start"><span class="text-rose-500 ml-2">•</span>نشكر الأصدقاء على لعبهم معنا</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold text-rose-700 mb-3">🎉 مراجعة الأسبوع</h5>
+                        <p class="text-gray-700">مراجعة جميع القيم التي تعلمناها والاحتفال بالتقدم المحرز</p>
+                    </div>
+                </div>
+                
+                <div class="mt-4 bg-yellow-50 rounded-lg p-4 border-r-4 border-yellow-400">
+                    <h5 class="font-bold text-yellow-800 mb-2">🏠 النشاط المنزلي</h5>
+                    <p class="text-gray-700">شكر جميع أفراد الأسرة وتطبيق جميع القيم التي تعلمناها</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- القيم المستهدفة -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="text-2xl ml-2">🎯</span>القيم والمهارات المستهدفة
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-emerald-50 to-emerald-100 rounded-lg p-5 border-2 border-emerald-200">
+                    <h4 class="font-bold text-emerald-800 mb-3 text-lg">🤲 القيم الإيمانية</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>✅ التعريف البسيط بالله سبحانه وتعالى</li>
+                        <li>✅ حب الله والشعور بقربه</li>
+                        <li>✅ شكر الله على نعمه</li>
+                        <li>✅ الحمد والثناء</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-teal-50 to-teal-100 rounded-lg p-5 border-2 border-teal-200">
+                    <h4 class="font-bold text-teal-800 mb-3 text-lg">🤝 القيم الاجتماعية</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>✅ آداب السلام والتحية</li>
+                        <li>✅ احترام الآخرين</li>
+                        <li>✅ التعاون والمشاركة</li>
+                        <li>✅ الأدب في التعامل</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6 mt-6">
+                <div class="bg-gradient-to-br from-pink-50 to-pink-100 rounded-lg p-5 border-2 border-pink-200">
+                    <h4 class="font-bold text-pink-800 mb-3 text-lg">🍎 الآداب العملية</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>✅ آداب الطعام والشراب</li>
+                        <li>✅ النظافة الشخصية</li>
+                        <li>✅ ترتيب الأشياء</li>
+                        <li>✅ عدم الإسراف</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gradient-to-br from-amber-50 to-amber-100 rounded-lg p-5 border-2 border-amber-200">
+                    <h4 class="font-bold text-amber-800 mb-3 text-lg">❤️ القيم الأسرية</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>✅ حب وطاعة الوالدين</li>
+                        <li>✅ احترام الكبار</li>
+                        <li>✅ العطف على الصغار</li>
+                        <li>✅ التعاون الأسري</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- أساليب التقييم -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="text-2xl ml-2">📊</span>أساليب التقييم
+            </h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-yellow-50 rounded-lg p-5">
+                    <h4 class="font-bold text-yellow-800 mb-3">👁️ الملاحظة المباشرة</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>🔍 مراقبة سلوك الطالب</li>
+                        <li>📝 تسجيل التطبيق العملي</li>
+                        <li>⭐ تقييم التفاعل مع الأنشطة</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-green-50 rounded-lg p-5">
+                    <h4 class="font-bold text-green-800 mb-3">🗣️ التقييم الشفهي</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>💬 أسئلة بسيطة عن القيم</li>
+                        <li>🎭 تمثيل المواقف</li>
+                        <li>📖 ترديد الأدعية البسيطة</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-purple-50 rounded-lg p-5">
+                    <h4 class="font-bold text-purple-800 mb-3">✋ التقييم العملي</h4>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>🤝 تطبيق آداب السلام</li>
+                        <li>🍎 ممارسة آداب الطعام</li>
+                        <li>❤️ إظهار الحب للوالدين</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- الأدوات والوسائل -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                <span class="text-2xl ml-2">🧰</span>الأدوات والوسائل التعليمية
+            </h3>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="bg-emerald-50 rounded-lg p-4 text-center">
+                    <div class="text-3xl mb-2">📖</div>
+                    <h4 class="font-bold text-emerald-800 mb-2">القصص الإسلامية</h4>
+                    <p class="text-sm text-gray-600">قصص بسيطة عن القيم</p>
+                </div>
+                <div class="bg-teal-50 rounded-lg p-4 text-center">
+                    <div class="text-3xl mb-2">🎵</div>
+                    <h4 class="font-bold text-teal-800 mb-2">الأناشيد</h4>
+                    <p class="text-sm text-gray-600">أناشيد تعليمية هادفة</p>
+                </div>
+                <div class="bg-pink-50 rounded-lg p-4 text-center">
+                    <div class="text-3xl mb-2">🖼️</div>
+                    <h4 class="font-bold text-pink-800 mb-2">البطاقات المصورة</h4>
+                    <p class="text-sm text-gray-600">صور توضيحية للآداب</p>
+                </div>
+                <div class="bg-amber-50 rounded-lg p-4 text-center">
+                    <div class="text-3xl mb-2">🎭</div>
+                    <h4 class="font-bold text-amber-800 mb-2">الأنشطة التمثيلية</h4>
+                    <p class="text-sm text-gray-600">تمثيل المواقف العملية</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ملاحظات مهمة -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+                <span class="text-2xl ml-2">📝</span>ملاحظات مهمة للمعلم
+            </h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="bg-emerald-50 rounded-lg p-4">
+                    <h4 class="font-bold text-emerald-800 mb-2">🎯 التدرج في التعليم</h4>
+                    <p class="text-gray-700">البدء بالمفاهيم البسيطة والتطبيق العملي المناسب للعمر</p>
+                </div>
+                <div class="bg-blue-50 rounded-lg p-4">
+                    <h4 class="font-bold text-blue-800 mb-2">❤️ القدوة الحسنة</h4>
+                    <p class="text-gray-700">كن قدوة في تطبيق القيم والآداب أمام الطلاب</p>
+                </div>
+                <div class="bg-amber-50 rounded-lg p-4">
+                    <h4 class="font-bold text-amber-800 mb-2">🔄 التكرار والتثبيت</h4>
+                    <p class="text-gray-700">تكرار القيم والآداب في مواقف مختلفة لتثبيتها</p>
+                </div>
+                <div class="bg-rose-50 rounded-lg p-4">
+                    <h4 class="font-bold text-rose-800 mb-2">🏠 التعاون مع الأسرة</h4>
+                    <p class="text-gray-700">التواصل مع الأهل لتطبيق القيم في البيت</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- التوقيعات -->
+        <div class="bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl shadow-lg p-6 mt-8">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">✍️ الإعداد والتوقيع</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="text-center">
+                    <div class="bg-emerald-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-emerald-800">👨‍🏫 المعلم</p>
+                        <p class="text-emerald-600 font-semibold">عبدالرحمن الحجيلي</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-teal-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-teal-800">👨‍💼 وكيل المدرسة</p>
+                        <p class="text-teal-600 font-semibold">جهاد الحيسوني</p>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 rounded-lg p-4 mb-2">
+                        <p class="font-bold text-green-800">👨‍💼 مدير المدرسة</p>
+                        <p class="text-green-600 font-semibold">عبدالله المخلفي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- زر الطباعة -->
+        <div class="text-center mt-8 no-print">
+            <button onclick="window.print()" class="print-btn text-white px-8 py-3 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                🖨️ طباعة خطة الدراسات الإسلامية
+            </button>
+        </div>
+    </div>
+</body>
+</html>
